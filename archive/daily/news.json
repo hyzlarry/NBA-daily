@@ -1,5 +1,81 @@
 [
   {
+    "published": "2026-12-12T15:46:58Z",
+    "url": "https://www.nba.com/news/starting-5-december-12-2026",
+    "title": "Starting 5: Celtics make history, Knicks-Heat renew rivalry",
+    "detail": "",
+    "label": "NBA 动态",
+    "source": "NBA.com"
+  },
+  {
+    "published": "2026-12-12T14:45:15Z",
+    "url": "https://www.nba.com/news/5-things-to-watch-knicks-heat-dec-12-2026",
+    "title": "5 things to watch as Heat host Knicks on ABC",
+    "detail": "",
+    "label": "NBA 动态",
+    "source": "NBA.com",
+    "gameId": "0022600345"
+  },
+  {
+    "published": "2026-12-12T06:51:49Z",
+    "url": "https://www.nba.com/news/spurs-injuries-continue-to-mount-as-they-lose-another-nba-cup-championship",
+    "title": "Spurs' injuries continue to mount as they lose another NBA Cup Championship",
+    "detail": "",
+    "label": "伤病动态",
+    "source": "NBA.com"
+  },
+  {
+    "published": "2026-12-12T06:25:05Z",
+    "url": "https://www.nba.com/news/takeaways-celtics-spurs-emirates-nba-cup-championship",
+    "title": "5 takeaways: Paul George shines late to help Celtics win Emirates NBA Cup",
+    "detail": "",
+    "label": "赛场纪实",
+    "source": "NBA.com",
+    "gameId": "0062600001"
+  },
+  {
+    "published": "2026-12-12T03:19:02Z",
+    "url": "https://www.nba.com/news/deaaron-fox-exits-nba-cup-championship-game",
+    "title": "Spurs guard De'Aaron Fox exits Emirates NBA Cup Championship with hamstring injury",
+    "detail": "",
+    "label": "伤病动态",
+    "source": "NBA.com",
+    "gameId": "0062600001"
+  },
+  {
+    "published": "2026-12-12T02:23:51Z",
+    "url": "https://www.nba.com/news/commissioner-silver-expansion-cup-nba-europe",
+    "title": "Commissioner Silver touches on expansion, NBA Europe, future of Emirates NBA Cup ahead of championship",
+    "detail": "",
+    "label": "NBA 动态",
+    "source": "NBA.com"
+  },
+  {
+    "published": "2026-12-12T00:50:48Z",
+    "url": "https://www.nba.com/news/jayson-tatum-2026-emirates-nba-cup-mvp",
+    "title": "Celtics' Jayson Tatum named Emirates NBA Cup MVP",
+    "detail": "",
+    "label": "NBA 动态",
+    "source": "NBA.com",
+    "gameId": "0062600001"
+  },
+  {
+    "published": "2026-12-12T00:17:06Z",
+    "url": "https://www.nba.com/news/celtics-spurs-super-fans-at-hinkle-fieldhouse",
+    "title": "Celtics, Spurs super fans at Hinkle Fieldhouse for Emirates NBA Cup Championship",
+    "detail": "",
+    "label": "NBA 动态",
+    "source": "NBA.com"
+  },
+  {
+    "published": "2026-12-11T21:48:54Z",
+    "url": "https://www.nba.com/news/pistons-share-updates-on-cunningham-and-duren",
+    "title": "Pistons share updates on Cade Cunningham, Jalen Duren",
+    "detail": "Cade Cunningham will miss more time as Jalen Duren is cleared to resume on-court activities for Detroit.",
+    "label": "NBA 动态",
+    "source": "NBA.com"
+  },
+  {
     "published": "2026-12-11T20:04:44Z",
     "url": "https://www.nba.com/news/20-numbers-to-know-emirates-nba-cup-championship",
     "title": "20 numbers to know ahead of the 2026 Emirates NBA Cup Championship",
@@ -31,6 +107,15 @@
     "detail": "",
     "label": "赛场纪实",
     "source": "ESPN"
+  },
+  {
+    "published": "2026-12-11T17:18:24Z",
+    "url": "https://www.nba.com/news/emirates-nba-cup-championship-spurs-celtics-live-updates",
+    "title": "Emirates NBA Cup Championship recap: Celtics top Spurs to take title",
+    "detail": "",
+    "label": "NBA 动态",
+    "source": "NBA.com",
+    "gameId": "0062600001"
   },
   {
     "published": "2026-12-11T17:14:09Z",
